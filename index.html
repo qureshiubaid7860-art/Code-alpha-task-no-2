@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="gallery-style.css">
+</head>
+<body>
+   <div>
+    <img class="logo" src="./logo.png" alt="logo">
+  </div>
+  <h1>My Image Gallery</h1>
+
+  <!--gallery filters-->
+  
+  <div class="filters">
+    <button class="filter-btn" data-category="all">All</button>
+    <button class="filter-btn" data-category="nature">Nature</button>
+    <button class="filter-btn" data-category="architecture">Architecture</button>
+    <button class="filter-btn" data-category="tech">Tech</button>
+  </div>
+
+  <!-- Gallery -->
+  <div class="gallery">
+    <div class="gallery-item" data-category="nature">
+      <img src="./1.jpg" alt="Nature 1">
+    </div>
+    <div class="gallery-item" data-category="nature">
+      <img src="./2.jpg" alt="Nature 2">
+    </div>
+    <div class="gallery-item" data-category="nature">
+      <img src="./3.jpg" alt="Nature 3">
+    </div>
+    <div class="gallery-item" data-category="nature">
+      <img src="./4.jpg" alt="Nature 4">
+    </div>
+    <!--arc-->
+    <div class="gallery-item" data-category="architecture">
+      <img src="./arc-1.jpg" alt="Architecture 1">
+    </div>
+        <div class="gallery-item" data-category="architecture">
+      <img src="./arc2.jpg" alt="Architecture 2">
+    </div>
+        <div class="gallery-item" data-category="architecture">
+      <img src="./arc-3.jpeg" alt="Architecture 3">
+    </div>
+        <div class="gallery-item" data-category="architecture">
+      <img src="./arc-4.jpeg" alt="Architecture 4">
+    </div>
+    <!-- tech-->
+    <div class="gallery-item" data-category="tech">
+      <img src="./tech-1.jpg" alt="Tech 1">
+    </div>
+    <div class="gallery-item" data-category="tech">
+      <img src="./tech-2.jpg" alt="Tech 2">
+    </div>
+    <div class="gallery-item" data-category="tech">
+      <img src="./tech-3.jpg" alt="Tech 3">
+    </div>
+    <div class="gallery-item" data-category="tech">
+      <img src="./tech-4.jpg" alt="Tech 4">
+    </div>
+
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="Large View">
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </div>
+
+<script src="gallery.js"></script>
+</body>
+</html>
